@@ -1,11 +1,55 @@
 {
   "source": "Google News RSS discovery / editorial review required",
-  "lastScanKst": "2026-11-23T11:27:07+09:00",
+  "lastScanKst": "2026-11-29T22:55:54+09:00",
   "status": "ok",
-  "newItems": 2,
+  "newItems": 4,
   "queriesSucceeded": 12,
   "queriesFailed": 0,
   "records": [
+    {
+      "id": "rss-d675d627768298",
+      "brand": "Subway",
+      "title": "Korean Lawmakers Add 576.8 Billion Won to Cover Subway Free-Ride Losses - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFlZ3NUTV9pMTJQSVAwLTRlS193eXFvcjc5TTFDVm5GSVI0V2NnOWJONWhJeHk1b1dTaEpCeFlvTG5reHdjd3dOc2o0eWhGTThHWmtaZzlDRGdkZ1AzLUtvZFRpaDJxSUIwNTZveTlvODQ5S0VyZkVFcGdzeGFXNDdzRlhOYU0zTnAzemxWTElxa2pFMzBHaDBtWjdyMWlXUkE?oc=5",
+      "source": "Seoul Economic Daily",
+      "publishedAt": "2026-11-27T01:14:28+00:00",
+      "discoveredAt": "2026-11-29T22:55:54+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-0523a6f5519da2",
+      "brand": "Subway",
+      "title": "Oksu Station on Seoul Subway Line 3 has appeared in Mexico, the hub of the Korean Wave in Latin Amer.. - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CcW1CNkRTdzBNaTVjbUxWRjBxQXNfWTBWOHlzTnFUN1htV0tVYS1kblZFNm4yNTZjY3F2dXE2TlBvTlRMQ2lCWlEtdDN3OEk?oc=5",
+      "source": "매일경제",
+      "publishedAt": "2026-11-26T23:07:11+00:00",
+      "discoveredAt": "2026-11-29T22:55:54+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-e72aa5a9ba47ac",
+      "brand": "McDonald's",
+      "title": "McDonald’s India launches Gochujang Butter McSpicy range featuring G-Dragon - IMPACT Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHl0WUg5QlFvUGlpVXVtVWpvRHhSRV9md1psTTV2cGxCenlmNXBXS20xZGk3VG4zMWNzQzV2YWZiZjZxZWZfYm1Ed0t4eHVYTmFoNjlEZkFmR3g3TzJhMWFMUTdNVlVnMFg4R1FhQWVLalZpdDZVREFXVXduNXpxUGxIeDhCUy1DVTg2d19qQzBwN1dFaHFQUEpETXp3ZnNMVkRSazVFdGhPTERaOW1xeS1paWk3ZGJka2ltcnRlSXBFdnFsTEU1eV9B?oc=5",
+      "source": "IMPACT Magazine",
+      "publishedAt": "2026-11-25T12:24:10+00:00",
+      "discoveredAt": "2026-11-29T22:55:54+09:00",
+      "query": "McDonald's",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-6297645defff4b",
+      "brand": "McDonald's",
+      "title": "McDonald's India – West & South turns up the heat with the Gochujang Butter McSpicy range, featuring G-Dragon - HospiBuz",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTTFiR3YtMDVfZHN5YXhQZEFRbU5JQmlBcGp1Ty1aWXkxd0t4UVBSN04yNWs0alZkcmNFZHBtYjRYVEwyNm42Z05RYUlJQ0NweENyM2JKaVYyU1pKV0RZMEFaRkcyREFHcm1KWGNUV3BjS00wM3p3clFxM05rNGZrd2RWQjUyRS1mVGNKMGZVVEItZms1YUx0UW96RnpYSHZBR25Dai1SdlJXeW9RQktuSjFMQW1SM0QwNnhUbHpkUXBrWlA5bEx1U2cxcE8tVUh6REoyajVhOW1BX1pUWU4ySm90X2N5eTNiNFpF0gHrAUFVX3lxTE9NMWJHdi0wNV9kc3lheFBkQVFtTklCaUFwanVPLVpZeTF3S3hRUFI3TjI1azRqVmRyY0VkcG1iNFhUTDI2bjZnTlFhSUlDQ3B4Q3IzYkppVjJTWkpXRFkwQVpGRzJEQUdybUpYY1RXcGNLTTAzendyUXEzTms0Zmt3ZFZCNTJFLWZUY0owZlVUQi1mazVhTHRRb3pGelhIdkFHbkNqLVJ2Uld5b1FCS25KMUxBbVIzRDA2eFRsemRRcGtaUDlsTHVTZzFwTy1VSHpESjJqNWE5bUFfWlRZTjJKb3RfY3l5M2I0WkU?oc=5",
+      "source": "HospiBuz",
+      "publishedAt": "2026-11-25T08:36:17+00:00",
+      "discoveredAt": "2026-11-29T22:55:54+09:00",
+      "query": "McDonald's",
+      "status": "검토 대기"
+    },
     {
       "id": "rss-a3eeb07a393fb4",
       "brand": "KFC",
