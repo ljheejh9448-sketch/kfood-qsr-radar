@@ -1,11 +1,88 @@
 {
   "source": "Google News RSS discovery / editorial review required",
-  "lastScanKst": "2026-11-29T22:55:54+09:00",
+  "lastScanKst": "2026-12-06T22:53:36+09:00",
   "status": "ok",
-  "newItems": 4,
+  "newItems": 7,
   "queriesSucceeded": 12,
   "queriesFailed": 0,
   "records": [
+    {
+      "id": "rss-9a9b69db9b64d4",
+      "brand": "KFC",
+      "title": "KFC India Introduces Korean Dunked Range Alongside Exclusive Fashion Campaign - Indian Retailer",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUpvaXZlR2NFSEIzcVVrNk9IZkVrNWpQRHVTeUZidmtIejRGNWVyV2ZmekNtb2JVRmN2a2pNMzBEWEhwdk05eW9NRU9hcThERk1ZN2xPZVBsNXlpd3ZNR3JEcjh1dHNKeXZXLU9ROGRMV2VfQWRlX1RfSm8tQjh5ZU5Bd2Q2UTJwQXR5YzlqX1Y3SmZ3M09ucjNZbldyTVFud29QX0U1X29Nd000N2NsZjQ0OWlGUHlCb19HSlllRzE3cjJBaHYzem9pLVVBMWpvZ29pUW0zYjU?oc=5",
+      "source": "Indian Retailer",
+      "publishedAt": "2026-12-04T06:14:03+00:00",
+      "discoveredAt": "2026-12-06T22:53:36+09:00",
+      "query": "KFC",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-dd41957fef433a",
+      "brand": "KFC",
+      "title": "KFC India blends streetwear and food with limited-edition Korean Drip Pants - Adgully",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOGIyYmhwbFZSTzlvNko5aldRQjd2UnA2cHMyWjZXb044SkMzNHVZNnNKeUltdHFyX3FONGk0OElGamhicXh3ejRzYlF2ZFFNbURxYjU5bmNhdFBWci1oMHhjTi1famlsUmRCcEF4dVN2Y1Q1UHRwd2h5ODZ1SklCQmZDUURvbUJSUmt4eWZXSVV3VmlBVVgzYXNwZHJkTmd1Qk5KZVBJdTVJQU40RjBv?oc=5",
+      "source": "Adgully",
+      "publishedAt": "2026-12-04T05:39:45+00:00",
+      "discoveredAt": "2026-12-06T22:53:36+09:00",
+      "query": "KFC",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-1c72538a58b993",
+      "brand": "KFC",
+      "title": "KFC India Launches Limited-Edition Korean Drip Pants - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSTg5VHFUTzBkU2VsOGxoRFg2VnFjaHIzbnN3cXFreXhmMnVkQ3hzZUU3Sjk4WUZTT1F2eWZzTkV4eWMxemlreGYySjFfeV9OaGhGdGJQZnNOMWIzcmsxVHpxLVM3N2M2a01QU2JMTVEyWU4xYnZhZHFvT2ZZLTJ5TjRpQkxyU2hfcFBHX0tIV1J2dUlrWk9lS0FBT3XSAaABQVVfeXFMTjNaZDh1d0tuSWZ3S1FSV29VZjhvbnJDVThVT1huY2lqNlFVaUxLbzNpVHBHSmx5MkVaX0EwX0JVaTdraUQ5UHgtcERuVkEzbnRjOUVGdWdsSFpWOGoxWGZmaUJET0pnMVRaSXlUMXBsOGdJcDA1c0NaX1lTNmV2MW1BWmk0NWZkanZRNkFSZDFKeGhOeHlpTXZUNDNsWTVzUA?oc=5",
+      "source": "The Tribune",
+      "publishedAt": "2026-12-04T05:02:47+00:00",
+      "discoveredAt": "2026-12-06T22:53:36+09:00",
+      "query": "KFC",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-1a2d521b76cc4a",
+      "brand": "Subway",
+      "title": "25 Years Later, Japanese Netizens Recall Late Korean Hero Lee Soo-hyun Amid Subway Push Incident - SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rOGFDN0h3Q2haVE5rYXJNNHd6bTBkeFBZclZCbUFGalNHWVN5cDNCMWFpZ1R3aldORXFvUHV4ak5IY1BlcXdrYzFHN0Z6VTM0Tnc4RHlka0lvb2xUd1NWTk1yY25GUkNQWGI0MHZB0gFmQVVfeXFMTTU0VW5EYzh5YzhTenNmNU5xeEwySjJxalJuSVh1NzBlTWFfaEJNakZjNFVCWWFFSEdTSkxwVEZmT3NGeGtVQnRTZGczZlpVaWlxcS1TNFVJaC1nWjJPd203c0xjN29R?oc=5",
+      "source": "SBS 뉴스",
+      "publishedAt": "2026-12-02T06:49:57+00:00",
+      "discoveredAt": "2026-12-06T22:53:36+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-c3ee16f450838a",
+      "brand": "Subway",
+      "title": "Japan Recalls Korean Student's Sacrifice After Tokyo Subway Killing - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTmJlRGFWR2Y0QVFOM1dhR1VxLUZQdXZFOWF1U2lyWHFkXzJvcWxjODBSRFpaTXZJay1wenNoekNfTElFd3NJV1lGd2daY0lpeWFoZmtFN1lIckRvTjVZMEJLdWtQV01zaVozTjJSOUlBMkJHX3M2eldWbEZwVGx3eGc1SkNjRkg3U2tMY0xienVjN2NzN2VrRHJtVFd4SmI1cVE?oc=5",
+      "source": "Seoul Economic Daily",
+      "publishedAt": "2026-12-02T03:55:19+00:00",
+      "discoveredAt": "2026-12-06T22:53:36+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-fe44eea62e5b24",
+      "brand": "Subway",
+      "title": "Late Korean Student Lee Su-hyun Re-examined in Japan Following Subway Murder by Chinese National - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNOER6OHl6cjZaVGExLVBDQUF5X00tU0RYZE9XbGRlOVlDVVcxV3pVX1NsWWhVeTVRUnd1RzNibGt3bkI2YmNvZjdJQTR0WUl6azE2YWZVUUI5Q0stSGJUWXg5TkVhaS1sYmpRbDRn?oc=5",
+      "source": "news.sbs.co.kr",
+      "publishedAt": "2026-12-02T01:55:14+00:00",
+      "discoveredAt": "2026-12-06T22:53:36+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-8d684ff2f7efd0",
+      "brand": "McDonald's",
+      "title": "McDonald’s drives 200 million+ impressions for Korean-inspired menu with Amazon MX Player - Adgully",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSG5FNFNpVkhyQ2NaWTlkYVRwWHJXT0d3cEJ2UkdJLXJJTGlfdVFjajIxMGhTVVg3ejVHdmNLMlRjVDlEVmRxdDU3TFlzVkJrZzFabkpTR0hnTDgzRjByR3BZdXIzXzFEaGtuc2RtVDZxQ2V4SXUxWEFQc1FFNDBVek9aN0lBbkxjSjBqbU9KUi1JSWFMaGtLeGVPUHVGYzZnM1liZ3AxV0hza05ROG9CeXV3T0ZJN1BCa0VRN29DVQ?oc=5",
+      "source": "Adgully",
+      "publishedAt": "2026-12-01T03:34:40+00:00",
+      "discoveredAt": "2026-12-06T22:53:36+09:00",
+      "query": "McDonald's",
+      "status": "검토 대기"
+    },
     {
       "id": "rss-d675d627768298",
       "brand": "Subway",
