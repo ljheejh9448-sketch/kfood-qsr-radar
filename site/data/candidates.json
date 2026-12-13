@@ -1,11 +1,33 @@
 {
   "source": "Google News RSS discovery / editorial review required",
-  "lastScanKst": "2026-12-06T22:53:36+09:00",
-  "status": "ok",
-  "newItems": 7,
-  "queriesSucceeded": 12,
-  "queriesFailed": 0,
+  "lastScanKst": "2026-12-13T23:16:45+09:00",
+  "status": "partial",
+  "newItems": 2,
+  "queriesSucceeded": 11,
+  "queriesFailed": 1,
   "records": [
+    {
+      "id": "rss-675d5a6d088615",
+      "brand": "Subway",
+      "title": "Korean Americans Lead Anti-Asian Hate Opposition After Subway Death - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHl2WTVFT2JiVWRJSjlVQWJqS25TRzNOLVd0emVOeEY3VEs0RDNKZENFYmR5S1Mtdk1wVno1WTQ2TUhneVg3SVBhN2ZLR2l0YklWWm5Wbm9xQXZGNFRabHZJVHB3OEU5YVBlSHlPZjMtdTRjdmNENnRoZDRqU3hxdy1BVE4?oc=5",
+      "source": "조선일보",
+      "publishedAt": "2026-12-09T23:48:35+00:00",
+      "discoveredAt": "2026-12-13T23:16:45+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-8f941b6795f0f5",
+      "brand": "Jollibee",
+      "title": "Jollibee Launches New Dynamite Chicken Sandwich With Korean-Inspired Spicy Sauce From $7.90 - Eatbook.sg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40cTdJbTYzMl9qbXpIWUExRF82MlJwcko4QjZWRkg3VVlsXy0yY1BWTDJ3SldSYUkyeUg1OGwxY1pibzFCalhuUl9iWXlwbDFOUUZwQWhnLVJ1REJqRWFySEZsUXTSAWpBVV95cUxQNm9FLXBIUVpnZ1JuMVlCaGpUbHBxSWhxd0tmZ2pnSkhkY0xqQkVRUDVoblJVaFkzTVk1MGh5RTN1bGE2bGYwaEJDR2hLTEtFUWJkNDVkSlY0X1FuUS1YNEE4cllEZExVNTJB?oc=5",
+      "source": "Eatbook.sg",
+      "publishedAt": "2026-12-08T09:33:08+00:00",
+      "discoveredAt": "2026-12-13T23:16:45+09:00",
+      "query": "Jollibee",
+      "status": "검토 대기"
+    },
     {
       "id": "rss-9a9b69db9b64d4",
       "brand": "KFC",
