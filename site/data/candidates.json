@@ -1,11 +1,33 @@
 {
   "source": "Google News RSS discovery / editorial review required",
-  "lastScanKst": "2026-12-13T23:16:45+09:00",
-  "status": "partial",
+  "lastScanKst": "2026-12-20T22:40:14+09:00",
+  "status": "ok",
   "newItems": 2,
-  "queriesSucceeded": 11,
-  "queriesFailed": 1,
+  "queriesSucceeded": 12,
+  "queriesFailed": 0,
   "records": [
+    {
+      "id": "rss-985b55643a4f37",
+      "brand": "Subway",
+      "title": "Boston subway hate crime — Korean-American Soldier Retaliates with Spin Kick - The Korea Daily",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hUUczN1J5dEJRZlBLYUhSRWtrY0Z3d184NlBsQlFiTUdEM0hpQVdRamxKUW5tZU9XcDEydDFtUHNsSHRJeldmc3NrOFlFZ2gxRnZJWWhUZXFmR0Qta2w4dA?oc=5",
+      "source": "The Korea Daily",
+      "publishedAt": "2026-12-16T02:39:09+00:00",
+      "discoveredAt": "2026-12-20T22:40:14+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
+    {
+      "id": "rss-503aacdbaf9a87",
+      "brand": "Subway",
+      "title": "Korean Student Studying in Germany Rescues Citizen From Subway Tracks in Berlin - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUaWF6RGU5TWpXb1hzbElJOTc5cWczLW5nQWhuRDhhSEpfNk8zTGtvNnNNaVIxUXE2WTBtc1pPMDNLQXVnRU0xbXZjeW5jT0dmOTRZajV6SjhDaE83bGY4RjY4UHVqVnpfdWtaSVJB?oc=5",
+      "source": "news.sbs.co.kr",
+      "publishedAt": "2026-12-14T13:01:15+00:00",
+      "discoveredAt": "2026-12-20T22:40:14+09:00",
+      "query": "Subway",
+      "status": "검토 대기"
+    },
     {
       "id": "rss-675d5a6d088615",
       "brand": "Subway",
