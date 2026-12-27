@@ -1,11 +1,22 @@
 {
   "source": "Google News RSS discovery / editorial review required",
-  "lastScanKst": "2026-12-20T22:40:14+09:00",
-  "status": "ok",
-  "newItems": 2,
-  "queriesSucceeded": 12,
-  "queriesFailed": 0,
+  "lastScanKst": "2026-12-27T22:37:02+09:00",
+  "status": "partial",
+  "newItems": 1,
+  "queriesSucceeded": 11,
+  "queriesFailed": 1,
   "records": [
+    {
+      "id": "rss-9b6539a0e7cc52",
+      "brand": "Jollibee",
+      "title": "Jollibee’s CBTL hits 250 cafés in Malaysia days after South Korean franchise split - Manila Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3U0UkVMTGZ6RWljODdCRjhzVzE4eHZiV2k4SWg5a3VvUGdocnk0TDU1d0VtNEtzLTNKSXFYWkhPYVprV2tfaTY3YXIxSS1hMHlKRGx3Qm5yZFUyMnBVZllWbUdIOUFNejR1ZDZkSTMwNUFTZGJsVjVNdExWZ2xBZVRlaUZUemJIdnR3dnYwRVY4OEdvVFNYX1FzNUpZTFlYc3JadC1lZ1ZLcXllS29Z?oc=5",
+      "source": "Manila Bulletin",
+      "publishedAt": "2026-12-23T00:48:10+00:00",
+      "discoveredAt": "2026-12-27T22:37:02+09:00",
+      "query": "Jollibee",
+      "status": "검토 대기"
+    },
     {
       "id": "rss-985b55643a4f37",
       "brand": "Subway",
